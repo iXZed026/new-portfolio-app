@@ -42,8 +42,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: 'https://danyal-lotfi-dev-portfolio.vercel.app/images/og-picture.png',
-        width: 630,
-        height: 700,
+        width: 1200,
+        height: 630,
         alt: 'Danyal Lotfi - Full Stack Developer',
         type: 'image/png',
       },
