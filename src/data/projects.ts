@@ -28,7 +28,7 @@ export const projects: Project[] = [
     year: 2025,
     tech: ["nextjs", "typescript"],
     links: [
-      { kind: "live", href: "https://next-mart-three.vercel.app" },
+      { kind: "live", href: "https://next-mart-shop.vercel.app/" },
       { kind: "code", href: "https://github.com/iXZed026/nextMart" },
     ],
     name: { en: "Next Mart", fa: "Next Mart" },
@@ -60,14 +60,14 @@ export const projects: Project[] = [
     year: 2026,
     tech: ["nextjs", "typescript", "tailwind"],
     links: [
-      { kind: "live", href: "https://new-portfolio-app-seven.vercel.app" },
+      { kind: "live", href: "https://danyal-lotfi-dev-portfolio.vercel.app/en" },
       { kind: "code", href: "https://github.com/iXZed026/new-portfolio-app" },
     ],
     name: { en: "Portfolio", fa: "پورتفولیو" },
     category: { en: "Personal website", fa: "وب‌سایت شخصی" },
     summary: {
-      en: "An English portfolio built to show my Next.js skills, with lazy loading and sections for skills and projects.",
-      fa: "یک پورتفولیوی انگلیسی برای نمایش مهارت‌هایم در Next.js، با بارگذاری تنبل و بخش‌هایی برای مهارت‌ها و پروژه‌ها.",
+      en: "A portfolio built to show my Next.js skills, with lazy loading and sections for skills and projects.",
+      fa: "یک پورتفولیوی  برای نمایش مهارت‌هایم در Next.js، با بارگذاری تنبل و بخش‌هایی برای مهارت‌ها و پروژه‌ها.",
     },
   },
 ];
