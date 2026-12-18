@@ -22,7 +22,7 @@ export const siteConfig = {
   contentUpdated: "2026-12-17",
   /** Search Console and webmaster verification (empty means the tag is not rendered). */
   verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ?? "",
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ?? "jgw4BTnZgpAnCXZK7Bamh8NmY6xXgc60NlN_Q7HJwGc",
     bing: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION ?? "",
   },
   /**
