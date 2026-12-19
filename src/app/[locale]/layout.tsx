@@ -11,6 +11,9 @@ import { IconSprite } from "@/components/shared/icons";
 import { MotionProvider } from "@/components/shared/motion-provider";
 import { SiteHeader } from "@/features/navigation";
 import { SiteFooter } from "@/features/footer";
+import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
+
 
 interface LayoutProps {
   children: ReactNode;
@@ -72,6 +75,8 @@ export default async function RootLayout({ children, params }: LayoutProps) {
           <main id="main">{children}</main>
           <SiteFooter locale={locale} dict={dict} />
         </MotionProvider>
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
