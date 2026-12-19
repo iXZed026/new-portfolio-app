@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { siteConfig } from "@/config/site";
 import type { SectionId } from "@/config/sections";
 import type { Locale } from "@/i18n/config";
@@ -8,7 +9,6 @@ import { ThemeToggle } from "./theme-toggle";
 
 export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const labels: Record<SectionId, string> = dict.nav;
-  const monogram = locale === "fa" ? "د ل" : "DL";
   const displayName = locale === "fa" ? siteConfig.nameFa : siteConfig.name;
 
   return (
@@ -18,12 +18,13 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dictionary 
           href="#home"
           className="order-1 flex items-center gap-3 font-bold tracking-tight text-ink no-underline"
         >
-          <span
-            aria-hidden="true"
-            className="grid h-9 w-9 place-items-center rounded-md bg-accent text-sm font-extrabold text-on-accent"
-          >
-            {monogram}
-          </span>
+          <Image
+            src="/images/Bold%20Black%20DL%20Monogram%20on%20Turquoise.png"
+            alt=""
+            width={36}
+            height={36}
+            className="h-9 w-9 rounded-md object-cover"
+          />
           <span className="sr-only text-lg sm:not-sr-only">{displayName}</span>
         </a>
 
