@@ -19,11 +19,11 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dictionary 
           className="order-1 flex items-center gap-3 font-bold tracking-tight text-ink no-underline"
         >
           <Image
-            src="/images/Bold%20Black%20DL%20Monogram%20on%20Turquoise.png"
+            src="/images/Bold Black DL Monogram on Turquoise.png"
             alt=""
             width={36}
             height={36}
-            className="h-9 w-9 rounded-md object-cover"
+            className="h-9 w-9 object-cover"
           />
           <span className="sr-only text-lg sm:not-sr-only">{displayName}</span>
         </a>
