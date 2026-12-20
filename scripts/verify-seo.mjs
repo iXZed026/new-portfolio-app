@@ -57,6 +57,8 @@ for (const locale of locales) {
   check(hreflangs.en?.endsWith("/en") && hreflangs.fa?.endsWith("/fa") && hreflangs["x-default"]?.endsWith("/en"), `hreflang en / fa / x-default (${Object.keys(hreflangs).join(", ")})`);
   check(/<meta property="og:locale" content="(en_US|fa_IR)"/.test(html), "og:locale set");
   check(/<meta property="og:image" content="https?:\/\//.test(html), "og:image is absolute");
+  const ogImage = tag(html, /<meta property="og:image" content="([^"]*)"/);
+  check(ogImage?.endsWith(`/images/open_graph_${locale}.png`), `og:image uses the ${locale} image (${ogImage})`);
   check(/<meta name="twitter:card" content="summary_large_image"/.test(html), "twitter:card summary_large_image");
 
   const blocks = all(html, /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g);

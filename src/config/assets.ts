@@ -1,4 +1,5 @@
 import type { ImageAsset, ProjectId } from "@/types";
+import type { Locale } from "@/i18n/config";
 
 /**
  * Every image on the site is declared here.
@@ -11,7 +12,7 @@ import type { ImageAsset, ProjectId } from "@/types";
 export const siteAssets: {
   heroPortrait: ImageAsset;
   projects: Record<ProjectId, ImageAsset>;
-  ogImage: { src: string | null };
+  ogImages: Record<Locale, string>;
 } = {
   heroPortrait: {
     src: "/images/me.jpeg",
@@ -60,6 +61,8 @@ export const siteAssets: {
       },
     },
   },
-  /** Optional static Open Graph image. When null, the generated /opengraph-image is used. */
-  ogImage: { src: null },
+  ogImages: {
+    en: "/images/open_graph_en.png",
+    fa: "/images/open_graph_fa.png",
+  },
 };

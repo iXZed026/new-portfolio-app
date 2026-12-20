@@ -25,7 +25,7 @@ export function buildMetadata(locale: Locale): Metadata {
   const meta = localeMeta[locale];
   const canonical = localeUrl(locale);
   const alternateLocale = locales.filter((l) => l !== locale).map((l) => localeMeta[l].ogLocale);
-  const staticOg = siteAssets.ogImage.src;
+  const ogImage = siteAssets.ogImages[locale];
 
   return {
     metadataBase: new URL(siteConfig.url),
@@ -48,13 +48,12 @@ export function buildMetadata(locale: Locale): Metadata {
       firstName: "Danyal",
       lastName: "Lotfi",
       username: siteConfig.github,
-      ...(staticOg ? { images: [{ url: staticOg, width: 1200, height: 630, alt: dict.meta.title }] } : {}),
+      images: [{ url: ogImage, width: 1734, height: 907, alt: dict.meta.title }],
     },
     twitter: {
       card: "summary_large_image",
       title: dict.meta.title,
       description: dict.meta.ogDescription,
-      ...(staticOg ? { images: [staticOg] } : {}),
     },
     robots: {
       index: true,
