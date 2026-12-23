@@ -43,7 +43,6 @@ npm run check        # typecheck + lint + build
 
 | Variable | Purpose |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Canonical origin without a trailing slash. Drives canonical URLs, hreflang, sitemap, robots, Open Graph and JSON-LD. Defaults to `https://danyal-lotfi-dev-portfolio.vercel.app`. **Set it in Vercel when the final domain is known.** |
 | `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Google Search Console HTML-tag token (the `content` value only). Empty means no tag is rendered. |
 | `NEXT_PUBLIC_BING_SITE_VERIFICATION` | Optional Bing Webmaster Tools token. |
 | `NEXT_PUBLIC_IMAGE_HOSTS` | Comma-separated extra hostnames allowed for remote `next/image` sources. |
@@ -136,14 +135,14 @@ No tool can guarantee rankings. The foundation targets the queries in the brief 
 
 ### Search Console setup (external steps)
 
-1. Deploy to Vercel and set `NEXT_PUBLIC_SITE_URL` to the final production origin; redeploy.
+1. Deploy to Vercel at `https://danyal-lotfi-dev-portfolio.vercel.app`; redeploy after any changes.
 2. In [Google Search Console](https://search.google.com/search-console) add a **URL-prefix** property for that origin (or a Domain property if you own the domain).
 3. Choose *HTML tag* verification, copy only the `content` value into `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION`, redeploy, then click **Verify**.
 4. Submit `https://<your-origin>/sitemap.xml` under *Sitemaps*.
 5. Use *URL inspection* on `/en` and `/fa` and request indexing.
 6. Make sure your GitHub, LinkedIn, Instagram and Telegram profiles name you "Danyal Lotfi" and link back to this site; that is the strongest off-site signal for the personal-name entity.
 
-`*.vercel.app` URLs are indexable. If you later move to a custom domain, set the new `NEXT_PUBLIC_SITE_URL` and add a permanent redirect from the old origin.
+`*.vercel.app` URLs are indexable. If you later move to a custom domain, update `src/config/site.ts`, `next.config.ts`, and all canonical metadata together, then add permanent redirects from the old origin.
 
 ## Deploying to Vercel
 

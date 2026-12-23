@@ -5,15 +5,7 @@ const extraImageHosts = (process.env.NEXT_PUBLIC_IMAGE_HOSTS ?? "")
   .map((host) => host.trim())
   .filter(Boolean);
 
-const siteHost = (() => {
-  try {
-    return new URL(
-      process.env.NEXT_PUBLIC_SITE_URL ?? "https://danyal-lotfi-dev-portfolio.vercel.app",
-    ).hostname;
-  } catch {
-    return "danyal-lotfi-dev-portfolio.vercel.app";
-  }
-})();
+const siteHost = "danyal-lotfi-dev-portfolio.vercel.app";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,

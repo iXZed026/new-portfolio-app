@@ -14,8 +14,8 @@ export const siteConfig = {
     en: "Full-Stack Developer (Frontend-focused)",
     fa: "توسعه‌دهنده فول‌استک (با تمرکز بر فرانت‌اند)",
   } satisfies Localized,
-  /** Canonical production origin. Override with NEXT_PUBLIC_SITE_URL on Vercel. */
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? DEFAULT_SITE_URL).replace(/\/+$/, ""),
+  /** Fixed canonical production origin for consistent international SEO signals. */
+  url: DEFAULT_SITE_URL,
   email: "danyal.lotfi2183@gmail.com",
   github: "iXZed026",
   /** Bump when content changes meaningfully; used for the sitemap lastModified value. */
